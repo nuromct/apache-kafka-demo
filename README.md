@@ -184,5 +184,4 @@ apache-kafka-demo/
 - [Apache Kafka Official Documentation](https://kafka.apache.org/documentation/)
 - [Bitnami Kafka Docker Image](https://hub.docker.com/r/bitnami/kafka)
 - [kafka-python Library](https://kafka-python.readthedocs.io/en/master/)
-- [Kafka UI (Provectus)](https://github.com/provectuslabs/kafka-ui)
 - [Kafka KRaft Mode Guide](https://kafka.apache.org/documentation/#kraft)
